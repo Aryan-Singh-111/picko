@@ -10,7 +10,10 @@
     "2 Hearts": 1,
     "A Woman's Worth": 1,
     "After the Love": 1,
-    "Criminal": 1
+    "Criminal": 1,
+    "Rehab": 1,
+    "Suddenly I See": 1,
+    "Signs": 1
   },
   "movies": {
     "Squid Game": 20,
@@ -39,14 +42,18 @@
     "Coronado": 1,
     "Letters by a Novice": 1,
     "Love in the City": 1,
-    "Paris Belongs to Us": 1
+    "Paris Belongs to Us": 1,
+    "The Housemaid": 1,
+    "Nothing like the Holidays": 1,
+    "La Dolce Vita": 1
   },
   "books": {
     "The Hobbit": 1,
     "Diary of a Wimpy Kid": 1,
     "It Ends With Us": 7,
     "Final Solutions": 1,
-    "Archaeoastronomy and the roots of science": 1
+    "Archaeoastronomy and the roots of science": 1,
+    "Miscellanea historica regni Bohemiae": 1
   },
   "shorts": {
     "Garvit-Priyansh - YouTube Foundry Class of 2026 | The Foundry Experience | @YouTubeMusic #TSeries": 5,
@@ -56,14 +63,20 @@
     "Defilade": 6,
     "AntMe!": 1,
     "Bio Miracle Bokutte Upa": 1,
-    "James Bond 007: Everything or Nothing": 1
+    "James Bond 007: Everything or Nothing": 1,
+    "Sonic Chaos": 1,
+    "Twinity": 1,
+    "Blasteroids": 1
   },
   "events": {
     "Concerts & live music": 4,
-    "Film screenings": 1
+    "Film screenings": 1,
+    "Sports events": 1
   },
   "podcasts": {
     "The Stories of Mahabharata": 1,
-    "How Did This Get Made?": 1
+    "How Did This Get Made?": 1,
+    "Hello from the Magic Tavern": 1,
+    "Figuring Out with Raj Shamani": 1
   }
 }
