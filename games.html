@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffaf4">
+  <title>PICKO - Games</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="category-page" data-category="games">
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="PICKO home"><img class="brand-logo" src="logo-category.svg" alt="PICKO"></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a><a class="active" aria-current="page" href="movies.html">Explore</a><a href="mood-picker.html">Mood Picker</a><a href="watchlist.html">Watchlist</a>
+    </nav>
+    <div class="header-tools">
+      <label class="search-box">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
+        <input id="globalSearch" type="search" placeholder="Search movies, music, games, books..." autocomplete="off">
+      </label>
+      <div class="header-actions">
+        <button class="guest-btn" id="guestBtn" type="button">Continue as Guest</button>
+        <button class="login-btn" type="button" id="loginBtn">Log in</button>
+        <button class="profile-btn" type="button" aria-label="Profile"><span>G</span><i></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="category-main">
+    <section class="category-heading">
+      <div>
+        <span id="categoryIcon" class="category-icon"></span>
+        <h1 id="categoryTitle">Movies &amp; Series</h1>
+      </div>
+      <nav class="category-chips" id="categoryChips" aria-label="Categories"></nav>
+    </section>
+    <div class="category-layout">
+      <aside class="filter-panel">
+        <div class="panel-title"><strong>Filters</strong><button id="resetFilters" type="button">Reset</button></div>
+        <div id="filters"></div>
+        <div class="filter-actions">
+          <button class="die-action" id="rollDie" type="button">✦ &nbsp; Roll the die</button>
+          <button class="surprise-action" id="surpriseMe" type="button">✣ &nbsp; Surprise me</button>
+          <button class="vibe-action" id="pickByVibe" type="button">★ &nbsp; Pick by Vibe</button>
+        </div>
+      </aside>
+      <div class="recommendation-content">
+      <section class="results-panel">
+        <div class="results-heading">
+          <div class="results-title-group"><h2 id="resultsTitle">Your Picks</h2><span id="dataStatus" class="data-status" role="status">Loading live picks…</span></div>
+          <div>
+            <button class="choose-roll" id="chooseRoll" type="button">◇ <span>Choose vs. Roll</span></button>
+            <button class="refresh-btn" id="refreshPicks" type="button">⟳ Refresh</button><button id="loadMorePicks" class="load-more-picks" type="button" hidden>More</button>
+          </div>
+        </div>
+        <div class="picks-grid" id="picks"></div>
+      </section>
+      <aside class="detail-panel" id="details"></aside>
+      <div class="lower-lists">
+        <section class="list-strip" id="trendingStrip"><h3>Trending Now</h3><div></div></section>
+        <section class="list-strip" id="classicStrip"><h3>All-Time Classics</h3><div></div></section>
+      </div>
+      </div>
+    </div>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="data.js"></script>
+  <script src="offline_catalog.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

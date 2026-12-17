@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 100" width="340" height="100">
+  <defs>
+    
+    <filter id="diceGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#B042FF" flood-opacity="0.35" />
+    </filter>
+
+    
+    <linearGradient id="topFace" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF7EB3" />
+      <stop offset="100%" stop-color="#FF6584" />
+    </linearGradient>
+
+    
+    <linearGradient id="leftFace" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9B51E0" />
+      <stop offset="100%" stop-color="#7B2CBF" />
+    </linearGradient>
+
+    
+    <linearGradient id="rightFace" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF758C" />
+      <stop offset="100%" stop-color="#FF7EB3" />
+    </linearGradient>
+  </defs>
+
+  
+  <g transform="translate(18, 12)" filter="url(#diceGlow)">
+    
+    <polygon points="36,4 68,22 36,40 4,22" fill="url(#topFace)" stroke="#FFFFFF" stroke-width="1.5" stroke-linejoin="round" />
+    
+    <polygon points="4,22 36,40 36,76 4,58" fill="url(#leftFace)" stroke="#FFFFFF" stroke-width="1.5" stroke-linejoin="round" />
+    
+    <polygon points="68,22 36,40 36,76 68,58" fill="url(#rightFace)" stroke="#FFFFFF" stroke-width="1.5" stroke-linejoin="round" />
+
+    
+    <ellipse cx="22" cy="22" rx="3.2" ry="2.1" fill="#FFFFFF" />
+    <ellipse cx="36" cy="22" rx="3.2" ry="2.1" fill="#FFFFFF" />
+    <ellipse cx="50" cy="22" rx="3.2" ry="2.1" fill="#FFFFFF" />
+
+    
+    <circle cx="13" cy="37" r="2.8" fill="#FFFFFF" />
+    <circle cx="27" cy="45" r="2.8" fill="#FFFFFF" />
+    <circle cx="13" cy="53" r="2.8" fill="#FFFFFF" />
+    <circle cx="27" cy="61" r="2.8" fill="#FFFFFF" />
+
+    
+    <circle cx="45" cy="45" r="2.6" fill="#FFFFFF" />
+    <circle cx="59" cy="37" r="2.6" fill="#FFFFFF" />
+    <circle cx="52" cy="49" r="2.6" fill="#FFFFFF" />
+    <circle cx="45" cy="61" r="2.6" fill="#FFFFFF" />
+    <circle cx="59" cy="53" r="2.6" fill="#FFFFFF" />
+  </g>
+
+  
+  <text x="104" y="54" font-family="&#39;Inter&#39;, &#39;Poppins&#39;, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="1.2" fill="#1E1B2E">PICKO</text>
+
+  
+  <text x="105" y="76" font-family="&#39;Inter&#39;, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="14.5" font-weight="500" letter-spacing="0.2" fill="#6B7280">Pick. Roll. Enjoy.</text>
+</svg>

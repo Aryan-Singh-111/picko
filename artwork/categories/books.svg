@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 96" width="112" height="96" fill="none">
+  <!-- Outer hard cover base -->
+  <path d="M12 24 L56 30 L100 24 V74 L56 80 L12 74 Z" fill="#ba824c" stroke="#ba824c" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Left open page -->
+  <path d="M17 18 C32 16 46 19 56 26 V72 C46 65 32 62 17 64 Z" fill="#fbf3e8" stroke="#ba824c" stroke-width="3.2" stroke-linejoin="round"/>
+  <!-- Right open page -->
+  <path d="M95 18 C80 16 66 19 56 26 V72 C66 65 80 62 95 64 Z" fill="#fbf3e8" stroke="#ba824c" stroke-width="3.2" stroke-linejoin="round"/>
+  <!-- Spine crease -->
+  <line x1="56" y1="26" x2="56" y2="72" stroke="#ba824c" stroke-width="2.8" stroke-linecap="round"/>
+  <!-- Bookmark ribbon on right page -->
+  <path d="M72 20 V44 L78 39 L84 44 V18" fill="#ba824c" stroke="#ba824c" stroke-width="1.6" stroke-linejoin="round"/>
+</svg>

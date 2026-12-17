@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffaf4">
+  <title>PICKO - Pick. Roll. Enjoy.</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="mood-picker.css">
+</head>
+<body class="home-page">
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="PICKO home"><img class="brand-logo" src="logo-home.svg" alt="PICKO"></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" aria-current="page" href="index.html">Home</a><a href="movies.html">Explore</a><a href="mood-picker.html">Mood Picker</a><a href="watchlist.html">Watchlist</a>
+    </nav>
+    <div class="header-tools">
+      <label class="search-box">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
+        <input id="globalSearch" type="search" placeholder="Search movies, music, games, books..." autocomplete="off">
+      </label>
+      <div class="header-actions">
+        <button class="guest-btn" id="guestBtn" type="button">Continue as Guest</button>
+        <button class="login-btn" type="button" id="loginBtn">Log in</button>
+        <button class="profile-btn" type="button" aria-label="Profile"><span>G</span><i></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="home-main">
+    <section class="hero" id="mood-picker">
+      <div class="hero-copy">
+        <h1>Pick. Roll. Enjoy.</h1>
+        <p>Your personalized entertainment roulette.<br>Decide what to enjoy in one roll.</p>
+      </div>
+      <button class="roll-combo" id="rollCombo" type="button">
+        <img class="mini-dice" src="artwork/home-die.svg" alt="" aria-hidden="true">
+        Roll Combo
+      </button>
+      <div class="mood-slider">
+        <strong id="moodValue">Chill to Thrill · Balanced</strong>
+        <div class="slider-row">
+          <span>Chill</span>
+          <input id="moodRange" type="range" min="0" max="4" value="2" aria-label="Chill to thrill">
+          <span>Thrill</span>
+        </div>
+        <div class="slider-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <p class="mood-picker-hint">Want a full combo for your <span id="moodHintName">Balanced</span> mood? Click <a href="mood-picker.html">Mood Picker</a> to see your highlighted row.</p>
+      </div>
+      <div class="mode-switch" aria-label="Choose how to discover">
+        <span class="mode-description" id="modeDescription">Roll a random pick from any category.</span>
+        <div class="mode-switch-buttons">
+          <button type="button" id="chooseMode">Choose Mode</button>
+          <button type="button" id="rollMode" class="active">Roll Mode <img class="dice-mini" src="artwork/home-die.svg" alt="" aria-hidden="true"></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="category-grid" id="cards" aria-label="Entertainment categories"></section>
+
+    <section class="bottom-bar" id="watch-list">
+      <button class="bottom-chip evening" type="button" aria-label="Roll a new matching movie, playlist, and food combination">
+        <strong>Evening Combo</strong>
+        <span id="eveningCombo">🎞 Movie + 🎧 Playlist + 🍿 Food Roll</span>
+      </button>
+      <button class="bottom-chip" type="button" id="groupRoll">
+        <svg class="people-icon" aria-hidden="true"><use href="icons.svg#users"></use></svg>
+        <strong>Invite Friends to Group Roll</strong><b>＋</b>
+      </button>
+      <div class="bottom-chip trending-chip">
+        <strong>Trending Now</strong>
+        <a data-category="movies" href="https://www.netflix.com/title/81040344" target="_blank" rel="noopener"><img src="artwork/movies/squid-game.svg" alt=""><em>Squid Game</em></a>
+        <a data-category="music" href="https://open.spotify.com/search/Bairan%20Banjaare" target="_blank" rel="noopener"><img src="artwork/music/bairan.svg" alt=""><em>Bairan</em></a>
+        <a data-category="games" href="https://www.rockstargames.com/gta-v" target="_blank" rel="noopener"><img src="artwork/games/grand-theft-auto-v.svg" alt=""><em>GTA V</em></a>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <dialog class="group-dialog" id="groupDialog"><button class="dialog-close" id="closeGroup" aria-label="Close">×</button><h2>Group Roll</h2><p>Invite friends to pick something together.</p><label>Share this invite link<input id="groupInvite" readonly></label><div><button id="copyGroup" type="button">Copy invite link</button><button id="startGroup" type="button">Start a group roll</button></div></dialog>
+  <dialog class="group-dialog profile-dialog" id="profileDialog"><button class="dialog-close" id="closeProfile" aria-label="Close">×</button><h2 id="profileGreeting">Your PICKO profile</h2><p>Your saved picks and preferences stay on this device.</p><a href="watchlist.html">Open Watchlist</a><button id="profileGuest" type="button">Continue as Guest</button></dialog>
+  <script src="data.js"></script>
+  <script src="offline_catalog.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

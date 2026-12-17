@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
+  <!-- Ribbon tails -->
+  <path d="M17 27 L12 42 L20 37.5 L24 42 L24 29" fill="#bf834d"/>
+  <path d="M31 27 L36 42 L28 37.5 L24 42 L24 29" fill="#bf834d"/>
+  <!-- Outer badge circle -->
+  <circle cx="24" cy="18" r="12" fill="#bf834d"/>
+  <!-- Inner white ring -->
+  <circle cx="24" cy="18" r="6.5" fill="#fbf3e8"/>
+</svg>

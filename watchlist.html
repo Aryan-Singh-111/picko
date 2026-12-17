@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffaf4"><title>PICKO - Watchlist</title><link rel="stylesheet" href="style.css">
+</head>
+<body class="home-page">
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="PICKO home"><img class="brand-logo" src="logo-category.svg" alt="PICKO"></a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="movies.html">Explore</a><a href="mood-picker.html">Mood Picker</a><a class="active" aria-current="page" href="watchlist.html">Watchlist</a></nav>
+    <div class="header-tools">
+      <label class="search-box">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
+        <input id="globalSearch" type="search" placeholder="Search movies, music, games, books..." autocomplete="off">
+      </label>
+      <div class="header-actions">
+        <button class="guest-btn" id="guestBtn" type="button">Continue as Guest</button>
+        <button class="login-btn" type="button" id="loginBtn">Log in</button>
+        <button class="profile-btn" type="button" aria-label="Profile"><span>G</span><i></i></button>
+      </div>
+    </div>
+  </header>
+  <main class="watchlist-main"><a class="back-link" href="index.html">← Home</a><h1>Your Watchlist</h1><p>Picks you saved on this device.</p><section id="watchlistItems" class="watchlist-grid"></section></main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="data.js"></script><script src="offline_catalog.js"></script><script src="script.js"></script>
+</body>
+</html>

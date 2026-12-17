@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FEF9C3">
+  <title>Mood Picker · PICKO</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="mood-picker.css">
+</head>
+<body class="mood-picker-page">
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="PICKO home"><img class="brand-logo" src="logo-category.svg" alt="PICKO"></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="movies.html">Explore</a><a class="active" aria-current="page" href="mood-picker.html">Mood Picker</a><a href="watchlist.html">Watchlist</a>
+    </nav>
+    <div class="header-tools">
+      <label class="search-box">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
+        <input id="globalSearch" type="search" placeholder="Search movies, music, games, books..." autocomplete="off">
+      </label>
+      <div class="header-actions">
+        <button class="guest-btn" id="guestBtn" type="button">Continue as Guest</button>
+        <button class="login-btn" type="button" id="loginBtn">Log in</button>
+        <button class="profile-btn" type="button" aria-label="Profile"><span>G</span><i></i></button>
+      </div>
+    </div>
+  </header>
+  <main class="mp-main">
+    <section class="mp-hero" aria-label="Choose your mood">
+      <div class="mp-intro"><span class="mp-eyebrow">YOUR PICKO MOOD BOARD</span><h1>Pick a mood. Roll a full combo.</h1><p>One mood, seven ways to enjoy it. Your Home slider and highlighted row stay in sync.</p></div>
+      <div class="mp-slider-panel"><div class="mp-slider-heading"><strong>Chill <span>→</span> Thrill</strong><span class="mp-current-label" id="mpCurrentLabel">LEVEL 3 · BALANCED</span></div>
+        <input id="mpMoodRange" type="range" min="1" max="5" value="3" aria-label="Mood level from chill to thrill">
+        <div class="mp-slider-labels"><span>Chill</span><span>Cozy</span><span>Balanced</span><span>Hype</span><span>Thrill</span></div>
+      </div>
+      <div class="mp-hero-actions"><button class="mp-primary" id="rollSelected" type="button">⚄ &nbsp; Roll Selected Row</button><button class="mp-secondary" id="refreshAll" type="button">⟳ &nbsp; Refresh All</button></div>
+    </section>
+    <div class="mp-filters mp-board-filters" aria-label="Filter category columns">
+      <strong>Show:</strong>
+      <button class="selected" type="button" data-column-filter="all">All</button>
+      <button type="button" data-column-filter="movies">Movies</button>
+      <button type="button" data-column-filter="music">Music</button>
+      <button type="button" data-column-filter="games">Games</button>
+      <button type="button" data-column-filter="curated">Curated</button>
+    </div>
+    <div class="mp-board" id="moodBoard" aria-label="Mood combinations">
+      <div class="mp-column-heading mp-rail-heading">MOOD LEVEL</div>
+      <div class="mp-column-heading" data-category-column="movies"><span class="mp-cat-icon movies"><img src="artwork/mood-picker/icons/movies.svg" alt=""></span>Movies</div>
+      <div class="mp-column-heading" data-category-column="music"><span class="mp-cat-icon music"><img src="artwork/mood-picker/icons/music.svg" alt=""></span>Music</div>
+      <div class="mp-column-heading" data-category-column="games"><span class="mp-cat-icon games"><img src="artwork/mood-picker/icons/games.svg" alt=""></span>Games</div>
+      <div class="mp-column-heading" data-category-column="shorts"><span class="mp-cat-icon shorts"><img src="artwork/mood-picker/icons/shorts.svg" alt=""></span>Shorts</div>
+      <div class="mp-column-heading" data-category-column="podcasts"><span class="mp-cat-icon podcasts"><img src="artwork/mood-picker/icons/podcasts.svg" alt=""></span>Podcasts</div>
+      <div class="mp-column-heading" data-category-column="books"><span class="mp-cat-icon books"><img src="artwork/mood-picker/icons/books.svg" alt=""></span>Books</div>
+      <div class="mp-column-heading" data-category-column="events"><span class="mp-cat-icon events"><img src="artwork/mood-picker/icons/events.svg" alt=""></span>Events</div>
+      <div id="moodRows" class="mp-rows"></div>
+    </div>
+    <section class="mp-active-combo" aria-live="polite">
+      <div class="mp-active-copy"><span id="activeComboLabel">ACTIVE BALANCED COMBO (ROW 3 / 5)</span><strong id="activeComboItems"></strong></div>
+      <div class="mp-combo-actions"><button class="mp-secondary" id="saveCombo" type="button">♡ &nbsp; Save Combo</button><button class="mp-primary" id="groupRoll" type="button">♧ &nbsp; Group Roll +</button></div>
+    </section>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="data.js"></script><script src="offline_catalog.js"></script><script src="script.js"></script><script src="mood-picker.js"></script>
+</body>
+</html>

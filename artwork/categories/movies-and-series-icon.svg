@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
+  <rect x="6" y="8" width="36" height="32" rx="4" stroke="#ac485b" stroke-width="3.2" stroke-linejoin="round"/>
+  <!-- Left & right vertical dividers -->
+  <line x1="15" y1="8" x2="15" y2="40" stroke="#ac485b" stroke-width="2.8"/>
+  <line x1="33" y1="8" x2="33" y2="40" stroke="#ac485b" stroke-width="2.8"/>
+  <!-- Horizontal center divider -->
+  <line x1="15" y1="24" x2="33" y2="24" stroke="#ac485b" stroke-width="2.8"/>
+  <!-- Left sprocket dividers -->
+  <line x1="6" y1="16" x2="15" y2="16" stroke="#ac485b" stroke-width="2.4"/>
+  <line x1="6" y1="24" x2="15" y2="24" stroke="#ac485b" stroke-width="2.4"/>
+  <line x1="6" y1="32" x2="15" y2="32" stroke="#ac485b" stroke-width="2.4"/>
+  <!-- Right sprocket dividers -->
+  <line x1="33" y1="16" x2="42" y2="16" stroke="#ac485b" stroke-width="2.4"/>
+  <line x1="33" y1="24" x2="42" y2="24" stroke="#ac485b" stroke-width="2.4"/>
+  <line x1="33" y1="32" x2="42" y2="32" stroke="#ac485b" stroke-width="2.4"/>
+</svg>

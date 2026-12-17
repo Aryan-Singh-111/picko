@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 112" width="96" height="112" fill="none">
+  <!-- Main outer cabinet body -->
+  <path d="M22 14 C22 10 25 8 29 8 H67 C71 8 74 10 74 14 V32 L80 56 V98 C80 101 77.5 103 74.5 103 H21.5 C18.5 103 16 101 16 98 V56 L22 32 V14 Z" fill="#fce4c6" stroke="#eb9b53" stroke-width="3.2" stroke-linejoin="round"/>
+  <!-- Top marquee header -->
+  <rect x="27" y="13" width="42" height="10" rx="2" fill="#f4b572" stroke="#eb9b53" stroke-width="2.4"/>
+  <!-- Screen bezel & CRT screen -->
+  <rect x="26" y="28" width="44" height="28" rx="4" fill="#fff3e3" stroke="#eb9b53" stroke-width="2.8"/>
+  <rect x="30" y="32" width="36" height="20" rx="2.5" stroke="#eb9b53" stroke-width="1.8" opacity="0.6"/>
+  <!-- Control deck divider -->
+  <path d="M16 58 L80 58" stroke="#eb9b53" stroke-width="3" stroke-linecap="round"/>
+  <path d="M22 58 L27 68 H69 L74 58" fill="#f7d3a8" stroke="#eb9b53" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Joystick & buttons -->
+  <line x1="36" y1="63" x2="36" y2="54" stroke="#eb9b53" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="36" cy="52" r="3.2" fill="#eb9b53"/>
+  <circle cx="52" cy="62" r="2.6" fill="#eb9b53"/>
+  <circle cx="60" cy="62" r="2.6" fill="#eb9b53"/>
+  <!-- Lower cabinet panel / coin doors -->
+  <rect x="26" y="74" width="44" height="22" rx="2.5" fill="#fff3e3" stroke="#eb9b53" stroke-width="2.4"/>
+  <rect x="34" y="79" width="11" height="12" rx="1.5" stroke="#eb9b53" stroke-width="2"/>
+  <rect x="51" y="79" width="11" height="12" rx="1.5" stroke="#eb9b53" stroke-width="2"/>
+  <circle cx="39.5" cy="85" r="1.4" fill="#eb9b53"/>
+  <circle cx="56.5" cy="85" r="1.4" fill="#eb9b53"/>
+</svg>
